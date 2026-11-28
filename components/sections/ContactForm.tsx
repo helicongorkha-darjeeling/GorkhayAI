@@ -161,7 +161,7 @@ function Estimate({
   selected: Interest[];
   property: PropertyType | null;
 }) {
-  const { upfront, monthly } = estimate(selected, property);
+  const { upfront, monthly, custom } = estimate(selected, property);
   const forWhom =
     property && property !== "other"
       ? `For a ${propertyCards[property].label.toLowerCase()}. `
@@ -195,6 +195,11 @@ function Estimate({
                 {formatINR(monthly)}
                 <span className="text-sm font-normal text-haze">/month</span>
               </>
+            )}
+            {custom && (
+              <span className={upfront > 0 || monthly > 0 ? "block text-sm font-normal text-haze" : ""}>
+                {upfront > 0 || monthly > 0 ? "+ software quoted on the call" : "Quoted on the call"}
+              </span>
             )}
           </>
         )}

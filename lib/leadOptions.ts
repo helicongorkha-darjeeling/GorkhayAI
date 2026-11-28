@@ -1,5 +1,11 @@
 // Shared by the contact form (client) and the lead schema (server).
-export const interests = ["Website", "AI Booking Bot", "Monthly Management", "Training"] as const;
+export const interests = [
+  "Hotel Software",
+  "Website",
+  "AI Booking Bot",
+  "Monthly Management",
+  "Training",
+] as const;
 export type Interest = (typeof interests)[number];
 
 export const propertyTypes = ["hotel", "homestay", "resort", "restaurant", "travel_agency", "other"] as const;

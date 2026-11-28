@@ -27,6 +27,10 @@ export const metadata: Metadata = {
   authors: [{ name: site.founder }],
   creator: site.name,
   keywords: [
+    "hotel management software",
+    "hotel front desk software",
+    "hotel dashboard",
+    "hotel transport dashboard",
     "hotel website design Darjeeling",
     "homestay website",
     "AI booking bot",
@@ -64,7 +68,9 @@ const jsonLd = {
   name: site.name,
   url: site.url,
   description: site.description,
-  founder: { "@type": "Person", name: site.founder, url: site.portfolioUrl },
+  founder: { "@type": "Person", name: site.founder },
+  telephone: site.phone,
+  email: site.email,
   areaServed: "IN",
   address: {
     "@type": "PostalAddress",

@@ -12,8 +12,8 @@ export function Contact() {
           <SectionHeading
             id="contact-title"
             eyebrow="Contact"
-            title="Let's fill your rooms"
-            intro="Tell us about your property and we'll set up a call to show you what we'd build."
+            title="Let's run your hotel better"
+            intro="Tell us how your property runs today and we'll set up a call to show you what we'd build."
           />
           <ol className="reveal mt-10 space-y-5">
             {[
@@ -23,7 +23,7 @@ export function Contact() {
                   ? "Three short steps in the form, or a message on WhatsApp or email."
                   : "Three short steps in the form, or a message by email.",
               ],
-              ["A free 20-minute call", "Upesh calls you, looks at how guests find and book you today, and suggests what to fix first."],
+              ["A free 20-minute call", "Upesh calls you, looks at how your team and your guests work today, and suggests what to build first."],
               ["A clear quote", "One price for exactly what you need. No surprises, and you can start small."],
             ].map(([title, body], i) => (
               <li key={title} className="flex gap-4">
@@ -55,7 +55,13 @@ export function Contact() {
               {site.email}
             </a>
           </div>
-          <p className="mt-8 text-sm text-haze">Based in {site.location}. Working with properties across the hills and beyond.</p>
+          <p className="mt-6 text-sm text-mist">
+            Or call Upesh on{" "}
+            <a href={site.phoneHref} className="font-semibold text-snow underline decoration-ember/50 underline-offset-4 hover:text-ember">
+              {site.phone}
+            </a>
+          </p>
+          <p className="mt-3 text-sm text-haze">Based in {site.location}. Working with properties across the hills and beyond.</p>
         </div>
         <ContactForm />
       </div>
