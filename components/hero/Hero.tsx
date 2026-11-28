@@ -7,7 +7,6 @@ import { useEffect, useRef, useState } from "react";
 import { gsap, ScrollTrigger, useGSAP } from "@/lib/gsap";
 import { heroStore } from "@/lib/heroStore";
 import { detect3DSupport } from "@/lib/useCan3D";
-import { site } from "@/lib/site";
 
 const HeroCanvas = dynamic(() => import("./HeroCanvas"), { ssr: false });
 
@@ -121,25 +120,21 @@ export function Hero() {
             <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-60 motion-reduce:hidden" />
             <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-400" />
           </span>
-          Now live: Hotel Teesta, Darjeeling
+          Now live: Mainali transport dashboard
           <span aria-hidden="true" className="transition-transform group-hover:translate-x-0.5">→</span>
         </a>
         <p className="hero-reveal eyebrow">
-          AI studio · Darjeeling, India
+          Hotel software · Darjeeling, India
         </p>
-        <h1 id="hero-title" className="hero-rise h-display mt-5 max-w-3xl text-[2.75rem] sm:text-6xl md:text-7xl lg:text-[5.5rem]">
-          AI that brings guests to <span className="italic text-ember">your door.</span>
+        <h1 id="hero-title" className="hero-rise h-display mt-5 max-w-3xl text-[2.75rem] sm:text-6xl md:text-7xl lg:text-[4.75rem]">
+          Front and back office for your hotel, <span className="italic text-ember">from your phone.</span>
         </h1>
         <p className="hero-reveal mt-6 [animation-delay:150ms] max-w-xl text-lg leading-relaxed text-mist md:text-xl">
-          Websites, booking bots and lead systems for hotels and homestays.
+          Front desk, transport and owner dashboards you can open anywhere in the world. Plus the websites and AI booking that bring guests in.
         </p>
         <div className="hero-reveal mt-9 [animation-delay:250ms] flex flex-col gap-3 sm:flex-row">
-          <a href={site.caseStudyUrl} target="_blank" rel="noopener" className="btn btn-primary">
-            See a live hotel site
-            <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
-              <path d="M5 11L11 5M6 5h5v5" stroke="currentColor" strokeWidth="1.8" fill="none" strokeLinecap="round" />
-            </svg>
-            <span className="sr-only">(opens in a new tab)</span>
+          <a href="#work" className="btn btn-primary">
+            See our work
           </a>
           <Link href="/#contact" className="btn btn-ghost">
             Book a call

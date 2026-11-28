@@ -12,7 +12,7 @@ export function Footer() {
             <span className="font-display text-xl">GorkhayAI</span>
           </Link>
           <p className="mt-4 text-sm leading-relaxed text-haze">
-            An AI studio from Darjeeling. Websites, booking bots and lead systems for hotels and homestays.
+            Front and back office for your hotel, from your phone. Hotel software, dashboards, websites and AI booking, made in Darjeeling.
           </p>
         </div>
         <nav aria-label="Footer">
@@ -32,6 +32,11 @@ export function Footer() {
             <li>
               <a href={`mailto:${site.email}`} className="hover:text-snow">
                 {site.email}
+              </a>
+            </li>
+            <li>
+              <a href={site.phoneHref} className="hover:text-snow">
+                {site.phone}
               </a>
             </li>
           </ul>

@@ -29,7 +29,7 @@ export async function POST(request: Request) {
   if (!url || !key) {
     console.error("Lead not saved: SUPABASE_URL / SUPABASE_ANON_KEY are not set");
     return NextResponse.json(
-      { ok: false, error: "Our form is being set up. Please message us on WhatsApp or email instead." },
+      { ok: false, error: `Our form is being set up. Please message us on WhatsApp or by email instead.` },
       { status: 503 },
     );
   }
@@ -39,7 +39,7 @@ export async function POST(request: Request) {
   if (error) {
     console.error("Lead insert failed", error.message);
     return NextResponse.json(
-      { ok: false, error: "Something went wrong. Please try again, or message us on WhatsApp." },
+      { ok: false, error: `Something went wrong. Please try again, or message us on WhatsApp.` },
       { status: 500 },
     );
   }

@@ -1,11 +1,11 @@
 import { SectionHeading } from "@/components/ui/SectionHeading";
+import { site } from "@/lib/site";
 
-const shipLog = [
-  { name: "Hills Tour and Travels", kind: "Tourism" },
-  { name: "Homestay Samaj", kind: "Homestays" },
-  { name: "Lamahata High School", kind: "Education" },
-  { name: "Bishwakarma Samaj", kind: "Community" },
-  { name: "AI for Students", kind: "AI" },
+const vision = [
+  ["Equitable AI access", "Good tools for hill businesses, not only big-city chains."],
+  ["Cultural preservation", "Software that respects how the hills already live and host."],
+  ["Self-sustaining villages", "Homestays and small hotels that earn more and depend less."],
+  ["Truth and curiosity", "Built from watching how people really work, not from templates."],
 ];
 
 export function About() {
@@ -39,6 +39,12 @@ export function About() {
             <div className="absolute inset-x-0 bottom-0 p-8">
               <p className="text-xs uppercase tracking-[0.22em] text-haze">Founder</p>
               <p className="mt-1 font-display text-2xl text-snow">Upesh Bishwakarma</p>
+              <a
+                href={site.phoneHref}
+                className="mt-3 inline-flex min-h-11 items-center gap-1.5 text-sm font-semibold text-ember transition-colors hover:text-ember-soft"
+              >
+                {site.phone}
+              </a>
             </div>
           </div>
           <figcaption className="sr-only">Upesh Bishwakarma, founder of GorkhayAI</figcaption>
@@ -57,20 +63,22 @@ export function About() {
           <div className="mt-6 space-y-5 text-lg leading-relaxed text-mist">
             <p>
               GorkhayAI is run by Upesh Bishwakarma, a self-taught AI builder from Lamahatta, Darjeeling. Upesh builds
-              practical infrastructure for remote communities: websites, homestay systems, tourism platforms and AI
-              tools that work for the people who live and host here.
+              practical infrastructure for remote communities. Today that means the software hotels run on: front
+              desk, transport and owner dashboards that work from a phone, plus websites, homestay systems and
+              tourism platforms.
             </p>
             <p>
-              Every project starts from understanding people, not templates. That is how we work with hotels and
-              homestays too. We build the system, stay with you every month, and train your team to use it.
+              Every project starts from understanding people and how they actually work. Collaborators call it the
+              magical touch. We build the system, stay with you every month, and train your team to use it.
             </p>
           </div>
           <div className="mt-10">
-            <p className="text-xs uppercase tracking-[0.18em] text-haze">Also built in the hills</p>
-            <ul className="mt-4 flex flex-wrap gap-2">
-              {shipLog.map((p) => (
-                <li key={p.name} className="rounded-full border border-white/10 px-3.5 py-1.5 text-sm text-mist">
-                  {p.name} <span className="text-haze">· {p.kind}</span>
+            <p className="text-xs uppercase tracking-[0.18em] text-haze">The vision</p>
+            <ul className="mt-4 grid gap-4 sm:grid-cols-2">
+              {vision.map(([title, body]) => (
+                <li key={title} className="border-l border-ember/40 pl-4">
+                  <p className="font-semibold text-snow">{title}</p>
+                  <p className="mt-1 text-sm leading-relaxed text-haze">{body}</p>
                 </li>
               ))}
             </ul>
@@ -78,7 +86,7 @@ export function About() {
           <dl className="mt-10 grid grid-cols-3 gap-4 border-t border-white/10 pt-8">
             {[
               ["Based in", "Lamahatta"],
-              ["Focus", "Hotels & homestays"],
+              ["Focus", "Hotel software"],
               ["Support", "Monthly"],
             ].map(([k, v]) => (
               <div key={k}>

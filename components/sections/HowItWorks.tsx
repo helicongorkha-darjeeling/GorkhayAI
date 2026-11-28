@@ -8,17 +8,17 @@ const steps = [
   {
     name: "Build",
     time: "Weeks 1–3",
-    body: "We visit or call, learn how your guests book today, then design and build your website, booking bot and lead sheet around it.",
+    body: "We sit with your team, learn how the hotel runs today, from bookings to pickups to the front desk, then build the software, website and booking bot around it.",
   },
   {
     name: "Launch",
     time: "Launch day",
-    body: "We go live, connect Google, WhatsApp and your lead sheet, and train your team so every enquiry gets a call back.",
+    body: "We go live on your team's phones, connect Google and WhatsApp, and train everyone until the new way is the easy way.",
   },
   {
     name: "Manage",
     time: "Every month",
-    body: "We update content and offers, tune the bot from real guest questions, and send you a simple report on your leads.",
+    body: "We keep it running, add what your team asks for next, tune the bot from real guest questions, and send you a simple monthly report.",
   },
 ];
 

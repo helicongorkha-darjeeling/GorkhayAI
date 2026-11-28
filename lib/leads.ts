@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { interests, propertyTypes } from "./leadOptions";
+import { contactMethods, interests, propertyTypes, roomRanges, timelines } from "./leadOptions";
 
 const optionalText = (max: number) =>
   z
@@ -17,7 +17,10 @@ export const leadSchema = z
     phone: optionalText(40).refine((v) => !v || /^[+\d][\d\s-]{6,}$/.test(v), "Please check your phone number"),
     property_name: optionalText(160),
     property_type: z.enum(propertyTypes).nullable().optional(),
-    interest: z.array(z.enum(interests)).max(4).default([]),
+    interest: z.array(z.enum(interests)).max(interests.length).default([]),
+    rooms: z.enum(roomRanges).nullable().optional(),
+    preferred_contact: z.enum(contactMethods).nullable().optional(),
+    timeline: z.enum(timelines).nullable().optional(),
     message: optionalText(2000),
     // Honeypot: real people never fill this in.
     company_website: z.string().max(500).optional(),
